@@ -1,5 +1,6 @@
 # Godot 4+ specific ignores
 .godot/
+/build/
 
 # Local backup of an older project layout
 /_sin_usar/
